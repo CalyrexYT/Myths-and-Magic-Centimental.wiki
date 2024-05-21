@@ -7,8 +7,8 @@
 
 ## **Contents:**
 - [Known Bugs](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Known-Bugs)
-- [Weapons](https://github.com/your-repo/wiki/Weapons)
-- [Armor](https://github.com/your-repo/wiki/Armor)
-- [Features](https://github.com/your-repo/wiki/Features)
-- [Staffs](https://github.com/your-repo/wiki/Staffs)
-- [Scrolls](https://github.com/your-repo/wiki/Scrolls)
+- [Weapons](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Weapons)
+- [Armor](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Armor)
+- [Features](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Features)
+- [Staffs](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Staffs)
+- [Scrolls](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Scrolls)
