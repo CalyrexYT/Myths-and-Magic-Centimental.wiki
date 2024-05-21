@@ -6,7 +6,7 @@
 - If you are interested in joining the server, please join this [Discord server](https://discord.gg/UA6dEaabFa) and DM one of the mods to show your interest!
 
 ## **Contents:**
-- [Known Bugs](https://github.com/your-repo/wiki/Known-Bugs)
+- [Known Bugs](https://github.com/CalyrexYT/Myths-and-Magic-Centimental/wiki/Known-Bugs)
 - [Weapons](https://github.com/your-repo/wiki/Weapons)
 - [Armor](https://github.com/your-repo/wiki/Armor)
 - [Features](https://github.com/your-repo/wiki/Features)
