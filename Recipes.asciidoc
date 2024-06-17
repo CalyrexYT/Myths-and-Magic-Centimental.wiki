@@ -154,17 +154,3 @@ C: CHORUS_INGOT
        
 
 C: CHORUS_INGOT
-
-### Shapeless Recipes
-
-#### Chorus Ingot
- 4x INFUSED_CHORUS_FRUIT
- 4x CHORUS_LUMP
-
-#### Infused Chorus Fruit
- 1x CHORUS_FRUIT
- 1x DRAGON_BREATH
-
-#### Health Scroll
- 1x PAPER
- 8x NETHER_STAR
